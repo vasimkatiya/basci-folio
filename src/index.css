@@ -1,0 +1,667 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Pacifico&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+  text-transform: capitalize;
+}
+
+.second img{
+  width: 77%;
+  border-radius: 50%;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid;
+}
+
+.btns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.btns button{
+  padding: 0.8rem 2rem;
+  font-size: large;
+  border-radius: 1.5rem;
+}
+
+.contact-btn{
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.contact-btn a
+{
+ text-decoration: none;
+ color: white;
+}
+.project-btn a{
+  text-decoration: none;
+  color: #000;
+}
+
+.contact-btn a:hover{
+  color: black;
+}
+
+.project-btn a:hover{
+  color: white;
+}
+
+.contact-btn:hover {
+  transition: 0.2s;
+  background-color: #ffffffa2;
+  color: black;
+}
+
+.project-btn{
+   background-color: #ffffffa2;
+   color: black;
+   border: 1px solid white;
+}
+
+.project-btn:hover{
+  background-color: transparent;
+  color: white;
+  transition: 0.2s;
+}
+
+
+.logo{
+  font-size: 1.5rem;
+  font-family: "Pacifico", cursive;
+  color: black;
+}
+
+.home{
+  margin-top: 2rem;
+  margin-left: 130px;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.icons{
+  display: none;
+  color: black;
+}
+
+.side-bar{
+  display: none;
+}
+
+.side-bar ul li a{
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+#home{
+  color: #fff;
+  height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  width: 100%;
+  background: linear-gradient(#0a0a0a,#894dc4);
+}
+
+.container{
+  display: flex;
+  flex-direction: row;
+  gap: 4rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main{
+  height: 90vh;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-line h1{
+  font-size: 4.5rem;
+}
+
+.main .container .first{
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.main .container .first .main-line{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-transform: capitalize;
+  gap: 1rem;
+}
+
+/* about page styling  */
+
+#about{
+  width: 100%;
+  height: 100vh;
+  color: #fff;
+  background-color: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  align-items: center;
+  flex-direction: row;
+  gap: 4rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-transform: capitalize;
+  text-align: center;  
+}
+
+.about{
+  width: 40%;
+  display: flex;
+  font-size: 1.3rem;
+  border-right: 1px solid white;
+  padding: 1rem;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.education-section{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.education-card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 3rem;
+  overflow: hidden;
+}
+
+.edu-card{
+  padding: 2rem 8.5rem;
+  display: flex;
+  flex-direction: column;
+  background-color:transparent;
+  border: 1px solid white;
+  border-radius: 2rem;
+}
+
+.edu-card:hover{
+  transition: 0.15s;
+  background: linear-gradient(#894dc4,purple);
+  border: 1px solid purple;
+  color: #fff;
+  transform: scale(1);
+}
+
+.div{
+  height: 20px;
+  width: 20px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: aqua;
+}
+
+header{
+  padding: 0.6rem;
+  margin: 0.5em;
+  border-radius: 3rem;
+  background-color: #ffffffa2;
+  /* color: purple; */
+  border: none;
+}
+
+header nav ul li:hover{
+  text-decoration:underline #894dc4;
+}
+
+header nav ul li a{
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+#skills{
+  height: 100vh;
+  width: 100%;
+  color: white;
+  background:linear-gradient(#894dc4,#0a0a0a);
+}
+
+.skill-container{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 80vw;
+  align-items: center;
+}
+
+.skill-card{
+  height: 17rem;
+  width: 13rem;
+  justify-self: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: black;
+  border-radius: 2rem;
+}
+
+.skills{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.skill-card .logo{
+  font-size: 7rem;
+}
+
+.skills .heading {
+  font-size: 5rem;
+  text-transform: uppercase;
+}
+
+#project{
+  height: 100vh;
+  width: 100%;
+  text-transform: capitalize;
+  font-weight: 700;
+  background-color: #0a0a0a;
+}
+
+.project{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  color: #fff;
+  flex-direction: column;
+  padding: 3rem;
+}
+
+.project .heading {
+  font-size: 5rem;
+}
+
+.project-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row;
+}
+
+.project-card{
+  height: 25rem;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 3rem;
+   background:linear-gradient(#894dc4);
+}
+
+.project-card button{
+  padding: 1rem 2rem;
+  font-size: large;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 2rem;
+  border: 1px solid white;
+  text-transform: capitalize;
+}
+
+.project-card button:hover{
+  background-color:transparent ;
+  color: rgb(121, 116, 116);
+  transition: 0.12s;
+}
+
+.project-card button a{
+  text-decoration: none;
+  color: black;
+}
+
+#contact{
+  height: 100vh;
+  width: 100%;
+  background-color: #0a0a0a;
+  color: white;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+input{
+  height: 3rem;
+  font-size: medium;
+  width: 25rem;
+  color: #000;
+  border: 1px solid white;
+}
+
+textarea{
+  height: 10rem;
+  border: 1px solid white;
+  width: 25rem;
+  color: #000;
+}
+
+form button{
+  padding: 0.7rem 4.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  background-color: #894dc4;
+  color: white;
+  border-radius: 1.5rem;
+  border: none;
+}
+
+form button:hover{
+  transition: 0.16s;
+  transform: scale(1.03);
+}
+
+.contact{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.contact .heading {
+  text-align: center;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .main-line h1 {
+    font-size: 3.5rem;
+  }
+
+  .skills .heading,
+  .project .heading,
+  .contact .heading {
+    font-size: 4rem;
+  }
+
+  .skill-container {
+    width: 90vw;
+    gap: 1.5rem;
+    /* overflow: hidden; */
+  }
+
+  .skill-card {
+    height: 15rem;
+    width: 11rem;
+  }
+
+  .skill-card .logo {
+    font-size: 6rem;
+  }
+
+  .project-container {
+    gap: 1.5rem;
+  }
+
+  .project-card {
+    height: 22rem;
+    width: 18rem;
+  }
+
+  input,
+  textarea {
+    width: 22rem;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Hide desktop nav and show mobile menu icon */
+  nav {
+    display: none;
+  }
+
+  .icons {
+    display: flex;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  /* Home section adjustments */
+  .home {
+    margin-left: 0;
+  }
+
+  .container {
+    flex-direction: column-reverse;
+    gap: 2rem;
+  }
+
+  .main {
+    width: 100%;
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .main-line h1 {
+    font-size: 2.8rem;
+    text-align: center;
+  }
+
+  .second img {
+    width: 60%;
+    display: none;
+  }
+
+  /* Sidebar */
+  .side-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 70%;
+    background-color: #fff;
+    display: none;
+    z-index: 99;
+    flex-direction: column;
+  }
+
+  .side-bar.show {
+    display: flex;
+  }
+
+  .side-bar ul {
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 1.5rem;
+  }
+
+  /* About section */
+  #about {
+    flex-direction: column;
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  .about {
+    width: 90%;
+    border-right: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 2rem;
+  }
+
+  .education-card {
+    gap: 2rem;
+  }
+
+  .edu-card {
+    padding: 1.5rem 4rem;
+  }
+
+  /* Skills section */
+  #skills {
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  .skill-container {
+    justify-content: center;
+  }
+
+  /* Projects section */
+  #project {
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  .project-container {
+    flex-direction: column;
+  }
+
+  .skill-card {
+    font-size: 0.4rem;
+  }
+
+  /* Contact section */
+  #contact {
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  input,
+  textarea {
+   width: 500px;
+   text-align: center;
+  }
+}
+
+/* Small mobile devices (max-width: 600px) */
+@media (max-width: 600px) {
+  header {
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .btns button {
+    padding: 0.6rem 1.2rem;
+    font-size: medium;
+  }
+
+  .main-line h1 {
+    font-size: 2.2rem;
+  }
+
+  .second img {
+    width: 80%;
+  }
+
+  .skills .heading,
+  .project .heading,
+  .contact .heading {
+    font-size: 3rem;
+  }
+
+  .skill-card {
+    height: 12rem;
+    width: 9rem;
+  }
+
+  .skill-card .logo {
+    font-size: 5rem;
+  }
+
+  .project-card {
+    height: 20rem;
+    width: 90%;
+    max-width: 18rem;
+  }
+
+  .edu-card {
+    padding: 1rem 2rem;
+  }
+
+  .about {
+    font-size: 1.1rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .main-line h1 {
+    font-size: 1.8rem;
+  }
+
+  .second img {
+    width: 90%;
+  }
+
+  .skill-card {
+    height: 10rem;
+    width: 8rem;
+  }
+
+  .skill-card .logo {
+    font-size: 4rem;
+  }
+
+  .btns {
+    gap: 1rem;
+  }
+
+  .btns button {
+    padding: 0.5rem 1rem;
+    font-size: small;
+  }
+}
